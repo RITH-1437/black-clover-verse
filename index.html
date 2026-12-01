@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Clover Verse | The grimoire encyclopedia</title>
+<meta name="description" content="An interactive Black Clover encyclopedia: characters, the nine Magic Knight squads, magic attributes, grimoires, devils, relationships and the story timeline. Anime-safe by default.">
+<meta name="theme-color" content="#06070a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Black Clover Verse">
+<meta property="og:title" content="Black Clover Verse | The grimoire encyclopedia">
+<meta property="og:description" content="An interactive Black Clover encyclopedia: characters, the nine Magic Knight squads, magic attributes, grimoires, devils, relationships and the story timeline. Anime-safe by default.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/cover/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/engine.min.css">
+<link rel="stylesheet" href="css/theme.min.css">
+</head>
+<body data-page="home" data-root="">
+<a class="skip" href="#main">Skip to content</a>
+<header id="nav"></header>
+<main id="main">
+  <section class='hero'><div class='wrap hero-grid'><div class='hero-copy'><p class='kicker'>The grimoire encyclopedia</p><h1><span class='gold'>Black Clover</span><small>Grimoires &amp; Magic Knights</small></h1><p class='lead'>Every Magic Knight, royal, elf, devil and spirit of Black Clover: the nine squads of the Clover Kingdom, the attributes they wield, the grimoires that chose them and the war against the Spade Kingdom. Anime-safe by default, with manga spoilers sealed until you open them.</p><form class='hero-search' id='hero-search' role='search'><div class='field'><span class='ico'><svg width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.2' aria-hidden='true'><circle cx='11' cy='11' r='7'/><path d='m20 20-3.5-3.5'/></svg></span><input class='input' type='search' placeholder='Try Asta, Black Bulls, Anti-Magic…' aria-label='Search the archive'></div><button class='btn primary' type='submit'>Search</button></form><div class='hero-ctas'><a class='btn' href='html/captains.html'>Knights</a><a class='btn' href='html/magic.html'>Magic</a><a class='btn' href='html/grimoires.html'>Grimoires</a></div><div class='stats' id='stats'></div></div><div class='hero-crest' aria-hidden='true'><svg viewBox='0 0 400 400'><defs><radialGradient id='hc' cx='50%' cy='50%' r='50%'><stop offset='0' stop-color='#e8c56a' stop-opacity='.5'/><stop offset='.58' stop-color='#5fd39a' stop-opacity='.16'/><stop offset='1' stop-color='#06070a' stop-opacity='0'/></radialGradient><linearGradient id='hg' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#fff6d8'/><stop offset='1' stop-color='#b98f3c'/></linearGradient><linearGradient id='hgr' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#9bf0c0'/><stop offset='1' stop-color='#2f9d6a'/></linearGradient></defs><circle cx='200' cy='200' r='196' fill='url(#hc)'/><g class='ring' fill='none' stroke='#e8c56a' stroke-opacity='.45'><circle cx='200' cy='200' r='170' stroke-dasharray='1 10' stroke-width='3'/><circle cx='200' cy='200' r='146'/></g><g class='ring r2' fill='none' stroke='#5fd39a' stroke-opacity='.35' stroke-width='1.4'><rect x='104' y='104' width='192' height='192' transform='rotate(45 200 200)'/><rect x='120' y='120' width='160' height='160'/></g><g class='ring r3' fill='none' stroke='#e0455a' stroke-opacity='.3' stroke-width='1.2'><circle cx='200' cy='200' r='112' stroke-dasharray='3 14'/></g><g class='float'><g fill='url(#hg)' opacity='.96'><ellipse cx='200' cy='146' rx='27' ry='38'/><ellipse cx='200' cy='146' rx='27' ry='38' transform='rotate(72 200 200)'/><ellipse cx='200' cy='146' rx='27' ry='38' transform='rotate(144 200 200)'/><ellipse cx='200' cy='146' rx='27' ry='38' transform='rotate(216 200 200)'/><ellipse cx='200' cy='146' rx='27' ry='38' transform='rotate(288 200 200)'/></g><path d='M200 208v72' stroke='url(#hgr)' stroke-width='7' stroke-linecap='round'/><circle cx='200' cy='200' r='17' fill='#06070a' stroke='url(#hg)' stroke-width='3'/><path d='M144 300L264 180' stroke='#dfe9f5' stroke-width='6' stroke-linecap='round'/><path d='M240 176l26-4 6 26' fill='none' stroke='#dfe9f5' stroke-width='6' stroke-linecap='round'/><path d='M132 292l24 24' stroke='#8b97a6' stroke-width='9' stroke-linecap='round'/></g><g class='glint' fill='#fff6d8'><circle cx='86' cy='128' r='3'/><circle cx='318' cy='304' r='2.5'/><circle cx='300' cy='96' r='2'/><circle cx='104' cy='330' r='2'/></g></svg></div></div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><div><p class="kicker">Featured</p><h2 class="section-title">Key <em>characters</em></h2></div>
+      <a class="btn" href="html/archive.html">Open the archive →</a></div>
+    <div class="grid-cards" id="featured"><div class="state loading"><span class="loader"></span><p>Loading records…</p></div></div>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><div><p class="kicker">Explore</p><h2 class="section-title">The archive</h2></div></div>
+    <div class="sections" id="sections"></div>
+  </div></section>
+  <section class="section"><div class="wrap spotlight" id="spotlight"></div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><div><p class="kicker">Story</p><h2 class="section-title">Story arcs</h2></div><a class="btn" href="html/timeline.html">Full timeline →</a></div>
+    <div class="arcs" id="arcs"></div>
+  </div></section>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <a href="https://rith-1437.github.io/anime-verse/">← Anime Verse</a>
+  <span>Anime-safe by default (episodes 1-170, through the Spade Kingdom war). Turn on manga spoilers for everything after that.</span>
+</div></footer>
+<noscript><p class="wrap" style="padding:20px 0">This encyclopedia needs JavaScript to load its records.</p></noscript>
+<script src="js/config.min.js"></script>
+<script src="js/data/characters.min.js"></script>
+<script src="js/data/world.min.js"></script>
+<script src="js/media-index.min.js"></script>
+<script src="js/engine/core.min.js"></script>
+<script src="js/engine/shell.min.js"></script>
+<script src="js/engine/viewer.min.js"></script>
+<script src="js/engine/home.min.js"></script>
+</body>
+</html>

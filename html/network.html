@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relationships | Black Clover Verse</title>
+<meta name="description" content="An interactive map of squads, family, rivalries, friendships and pacts in Black Clover.">
+<meta name="theme-color" content="#06070a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Black Clover Verse">
+<meta property="og:title" content="Relationships | Black Clover Verse">
+<meta property="og:description" content="An interactive map of squads, family, rivalries, friendships and pacts in Black Clover.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/cover/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../css/engine.min.css">
+<link rel="stylesheet" href="../css/theme.min.css">
+</head>
+<body data-page="network" data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header id="nav"></header>
+<main id="main">
+  <section class="page-head"><div class="wrap">
+    <p class="kicker">Relationships</p>
+    <h1 class="section-title">Relationship <em>flow</em></h1>
+    <p class="lead">Pick anyone to see who they are connected to, grouped by kind of relationship. Click a name to put them in the centre.</p>
+  </div></section>
+  <section class="section" style="padding-top:24px"><div class="wrap rel-layout">
+    <aside class="rel-side panel" aria-label="Choose who to centre">
+      <div class="field"><span class="ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><input class="input" id="rel-q" type="search" autocomplete="off" placeholder="Find anyone…" aria-label="Find anyone"></div>
+      <div class="chip-row" id="rel-types" aria-label="Record types"></div>
+      <div class="rel-list" id="rel-list"><div class="state loading"><span class="loader"></span><p>Loading records…</p></div></div>
+    </aside>
+    <div class="rel-main">
+      <div class="rel-top">
+        <nav class="rel-trail" id="rel-trail" aria-label="Recently viewed"></nav>
+        <div class="chip-row rel-groups" id="rel-groups" aria-label="Relationship kinds"></div>
+      </div>
+      <div class="flow" id="flow" aria-live="polite">
+        <svg class="flow-lines" id="flow-lines" aria-hidden="true"></svg>
+        <div class="flow-col" id="flow-left"></div>
+        <div class="flow-centre" id="flow-centre"></div>
+        <div class="flow-col" id="flow-right"></div>
+      </div>
+    </div>
+  </div></section>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <a href="https://rith-1437.github.io/anime-verse/">← Anime Verse</a>
+  <span>Anime-safe by default (episodes 1-170, through the Spade Kingdom war). Turn on manga spoilers for everything after that.</span>
+</div></footer>
+<noscript><p class="wrap" style="padding:20px 0">This encyclopedia needs JavaScript to load its records.</p></noscript>
+<script src="../js/config.min.js"></script>
+<script src="../js/data/characters.min.js"></script>
+<script src="../js/data/world.min.js"></script>
+<script src="../js/media-index.min.js"></script>
+<script src="../js/engine/core.min.js"></script>
+<script src="../js/engine/shell.min.js"></script>
+<script src="../js/engine/viewer.min.js"></script>
+<script src="../js/engine/network.min.js"></script>
+</body>
+</html>
